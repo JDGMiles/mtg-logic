@@ -34,6 +34,7 @@ button, input { font: inherit; color: inherit; }
 .face img { display: block; width: 100%; height: 100%; }
 .mask { position: absolute; overflow: hidden; color: #000; display: flex; align-items: center; line-height: 1.18; }
 .mask p { width: 100%; padding: 0 2.5%; }
+.mask .name { width: 92%; margin: 0 auto; padding: 0; text-align: center; white-space: nowrap; }   /* a square with no clue */
 .up .coord {
   position: absolute; left: 9%; top: 12.5%; padding: 0 7px; border-radius: 4px;
   background: #000c; color: #fff; font-weight: 700; font-size: calc(var(--h) * .128); line-height: 1.28;
@@ -203,7 +204,7 @@ class CardView {
     const m = cell.mask;
     this.face.innerHTML =
       `<img src="images/${cell.img}" alt="${cell.answers[0]}">` +
-      `<div class="mask" style="left:${m.x}%;top:${m.y}%;width:${m.w}%;height:${m.h}%;background:${m.bg || "#eee"}"><p>${clueHTML(cell.clue || cell.answers[0])}</p></div>` +
+      `<div class="mask" style="left:${m.x}%;top:${m.y}%;width:${m.w}%;height:${m.h}%;background:${m.bg || "#eee"}">${cell.clue ? `<p>${clueHTML(cell.clue)}</p>` : `<p class="name">★ ★ ${clueHTML(cell.answers[0])} ★ ★</p>`}</div>` +
       `<span class="coord">${cell.coord}</span>`;
     this.fitClue();
   }
