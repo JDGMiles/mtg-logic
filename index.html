@@ -203,7 +203,7 @@ class CardView {
     const m = cell.mask;
     this.face.innerHTML =
       `<img src="images/${cell.img}" alt="${cell.answers[0]}">` +
-      `<div class="mask" style="left:${m.x}%;top:${m.y}%;width:${m.w}%;height:${m.h}%;background:${m.bg || "#eee"}"><p>${clueHTML(cell.clue || "There’s no clue on this card.")}</p></div>` +
+      `<div class="mask" style="left:${m.x}%;top:${m.y}%;width:${m.w}%;height:${m.h}%;background:${m.bg || "#eee"}"><p>${clueHTML(cell.clue || cell.answers[0])}</p></div>` +
       `<span class="coord">${cell.coord}</span>`;
     this.fitClue();
   }
