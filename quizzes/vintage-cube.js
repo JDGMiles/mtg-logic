@@ -67,7 +67,7 @@ loadQuiz({
     { img: "ltc-68-sail-into-the-west.webp", answers: ["Sail into the West"],
       clue: "The word ‘exile’ appears in the Oracle text of both [C3] and [A6]." },
     { img: "nph-33-deceiver-exarch.webp", answers: ["Deceiver Exarch"],
-      clue: "No clue… BAZINGA!" },
+      clue: "★ ★ No clue… BAZINGA! ★ ★" },
     { img: "tmp-315-ancient-tomb.webp", answers: ["Ancient Tomb"],
       clue: "Sail into the West is in this quiz. Row 2 contains exactly two members of the Power Nine." },
     // Row 6
